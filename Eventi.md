@@ -35,9 +35,10 @@ L'assegnazione a una o all'altra categoria dovrebbe essere semplice e chiara e v
 ### `eventolocale`
 * L'evento appare nella prima parte di `/eventi/`. Ad ogni evento è associata una linea. 
 * La descrizione deve essere breve perché apparirà in una finestra modale. Per un report/commento approfondito sull'evento è consigliabile creare un vero e proprio post del blog.
-* Riportiamo un esempio di intestazione contenente tutti i campi possibili:
 
-    ---
+Riportiamo un esempio di intestazione contenente tutti i campi possibili:
+
+     ---
     layout: event
     categories: eventolocale
     title:  "International School Day"
@@ -47,6 +48,7 @@ L'assegnazione a una o all'altra categoria dovrebbe essere semplice e chiara e v
     report:
     facebook:
     link: 
+    
     ---
 
 **Poi completo l'intestazione e spiego i vari link**
