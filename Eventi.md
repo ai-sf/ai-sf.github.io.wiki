@@ -1,4 +1,4 @@
-# Gli eventi
+# Aggiungere un evento
 Ogni evento è identificato da un file in `_posts/eventi/` con un nome del tipo data+nome+estensione, come `2014-08-10-ICPS.md` (la data è da riferirsi all'inizio dell'evento e non alla creazione dell'articolo).
 
 Ogni file è composto da un'intestazione, in cui vengono specificati dei tag, e da un corpo testo che contiene la descrizione dell'evento.
