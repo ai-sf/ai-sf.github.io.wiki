@@ -31,5 +31,6 @@ Il body dell'articolo, come già detto, si scrive in Markdown. In sintesi:
 * Per le intestazioni usare # o ## a inizio riga
 * Per i link la sintassi è `[nome link](http://www.ai-sf.it)`
 * Per le immagini: è necessario caricarle in qualche sottocartella di /img/. Per immagini generiche si consiglia /img/blog/, oppure in /img/photos/ per foto di eventi. La sintassi per incorporare l'immagine è `![](/img/percorso/nomeimmagine)`
+* Per i file pdf o simili conviene caricarli sull'ownCloud, e usare il link condiviso
 
 Si rimanda a [questo](http://daringfireball.net/projects/markdown/syntax) per maggiori informazioni sul Markdown.
