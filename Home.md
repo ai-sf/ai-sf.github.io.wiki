@@ -14,3 +14,7 @@ Per i geek: maggiori informazioni sulla documentazione di Jekyll e Github Pages.
 # Si, ma come modifico pagine e post?
 
 Vedi pagine in barra laterale.
+
+# Sintassi e librerie
+
+In generale come sintassi si usa un misto di Markdown e HTML5. Per le pagine viene usata la libreria css [Materializecss](http://www.materializecss.com).
