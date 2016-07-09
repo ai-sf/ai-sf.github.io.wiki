@@ -17,9 +17,19 @@ Un articolo avrà quindi circa quest'aspetto:
     title:  "Titolo dell'Articolo"
     date:   2015-07-01 13:33:04
     author: Giulio Pasqualetti
-    categories: categoria1 categoria2 categoria3
+    categories: blog categoria1 categoria2 categoria3
     tags: tag1 tag2 tag3
     thumbnail: immaginearticolo.png
     ---
     Fu la conclusione e l'appuntamento di ieri, che noi dovessimo in questo giorno discorrere, quanto piú distintamente e particolarmente per noi si potesse, intorno alle ragioni naturali e loro efficacia, che per l'una parte e per l'altra sin qui sono state prodotte da i fautori della posizione Aristotelica e Tolemaica e da i seguaci del sistema Copernicano.
 
+È consigliabile prendere uno degli articoli già esistenti come punto di riferimento iniziale, soprattutto per l'intestazione.
+
+### Cheatsheet per il body
+
+Il body dell'articolo, come già detto, si scrive in Markdown. In sintesi:
+* Per le intestazioni usare # o ## a inizio riga
+* Per i link la sintassi è `[nome link](http://www.ai-sf.it)`
+* Per le immagini: è necessario caricarle in qualche sottocartella di /img/. Per immagini generiche si consiglia /img/blog/, oppure in /img/photos/ per foto di eventi. La sintassi per incorporare l'immagine è `![](/img/percorso/nomeimmagine)`
+
+Si rimanda a [questo](http://daringfireball.net/projects/markdown/syntax) per maggiori informazioni sul Markdown.
